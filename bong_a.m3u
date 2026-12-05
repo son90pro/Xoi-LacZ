@@ -1,142 +1,94 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (ROY)
-https://live2.pro2cdnlive.com/live/channel1.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ Napoli vs Lecce (JOHAN)
+https://live2.pro2cdnlive.com/live/channel12.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (HD ROY)
-https://live2.streamhaulcdn.com/livecdn/channel-1.flv?auth_key=3000001796475046-0-0-6cf058a3706a2ee8fb0efd21b6f99cd1
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ Napoli vs Lecce (HD JOHAN)
+https://live2.streamhaulcdn.com/livecdn/channel-12.flv?auth_key=3000001796504750-0-0-6082134828f6a676ecc3f5dc7fe06d35
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (NICK)
-https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=84cacce74fe9edf915e36aa61c320d76&wsABSTime=1796518248
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (HD NICK)
-https://live2.streamhaulcdn.com/livecdn/channel-5.flv?auth_key=3000001796475050-0-0-33e1cbacfea9446d51742662d2e1c154
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (BRADY)
-https://live3979.zundrixmediapipeline.com/live/channel15.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (HD BRADY)
-https://live2.streamhaulcdn.com/livecdn/channel-15.flv?auth_key=3000001796475073-0-0-83ee8d31073fdc98e972cd48a31337a5
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (FABIO)
-https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=26947c00f132c8e349c65a1739e9ec21&wsABSTime=1796518276
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (HD FABIO)
-https://live2.streamhaulcdn.com/livecdn/channel-2.flv?auth_key=3000001796475077-0-0-90126cedf94c31b1f7ef94256a99d724
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (MAX)
-https://live3979.zundrixmediapipeline.com/live/channel6.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:30 05/12 ⚽ Chelsea vs Liverpool (HD MAX)
-https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=57e9a6e34762e7ee13090241f47d40f0&wsABSTime=1796518283
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 05/12 ⚽ Bắc Ninh vs HL Hà Tĩnh (KEN)
-https://live3979.zundrixmediapipeline.com/live/channel18.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 05/12 ⚽ Bắc Ninh vs HL Hà Tĩnh (HD KEN)
-https://live2.streamhaulcdn.com/livecdn/channel-18.flv?auth_key=3000001796475088-0-0-7ec50ec2bccb165261ab2132eecaad61
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nhz48vmd7o/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 05/12 ⚽ PVF-CAND FC vs Thái Nguyên (XMEN)
-https://live3979.zundrixmediapipeline.com/live/channel13.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nhz48vmd7o/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 05/12 ⚽ PVF-CAND FC vs Thái Nguyên (HD XMEN)
-https://live2.streamhaulcdn.com/livecdn/channel-13.flv?auth_key=3000001796475094-0-0-816c9171972b4cef85833fd3c6fcb004
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhedgxqwzv/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 05/12 ⚽ Xuân Thiện Phú Thọ vs Huda Huế (FELIX)
-https://live3979.zundrixmediapipeline.com/live/channel24.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhedgxqwzv/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 05/12 ⚽ Xuân Thiện Phú Thọ vs Huda Huế (HD FELIX)
-https://live2.streamhaulcdn.com/livecdn/channel-24.flv?auth_key=3000001796475099-0-0-b8f2c2a2662e831ef21bdb94b84c3005
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh61z5m7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 05/12 ⚽ Chonburi FC vs Rasisalai United (POLO)
-https://live3979.zundrixmediapipeline.com/live/channel10.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh61z5m7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 05/12 ⚽ Chonburi FC vs Rasisalai United (HD POLO)
-https://live2.streamhaulcdn.com/livecdn/channel-10.flv?auth_key=3000001796475106-0-0-4fdbe33c873254b5bee23f18aeb8d4d3
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh5e0pmd7o/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:30 05/12 ⚽ Sisaket United vs Lamphun Warriors (BEE)
-https://live3979.zundrixmediapipeline.com/live/channel8.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh5e0pmd7o/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:30 05/12 ⚽ Sisaket United vs Lamphun Warriors (HD BEE)
-https://live2.streamhaulcdn.com/livecdn/channel-8.flv?auth_key=3000001796475112-0-0-cca45657e298daca14eac204e60fd0e7
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/e4wyrn1tpv0q86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 05/12 🏀 Beijing Royal vs Beijing Ducks (KOBE)
-https://live3979.zundrixmediapipeline.com/live/channel27.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/e4wyrn1tpv0q86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 05/12 🏀 Beijing Royal vs Beijing Ducks (HD KOBE)
-https://live2.streamhaulcdn.com/livecdn/channel-27.flv?auth_key=3000001796475117-0-0-07487713d3c541cd7aed11742847ea40
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/yl5ergyt6k6r8k0/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 05/12 🏀 Zhejiang Chouzhou vs Tianjin Pioneers (TOMMY)
-https://live3979.zundrixmediapipeline.com/live/channel29.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/yl5ergyt6k6r8k0/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 05/12 🏀 Zhejiang Chouzhou vs Tianjin Pioneers (HD TOMMY)
-https://live2.streamhaulcdn.com/livecdn/channel-29.flv?auth_key=3000001796475123-0-0-1808b9e7905f6471eb48e813fe00ee76
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gx7lm73tevwr2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 05/12 🏀 Fujian Jinjiang Tourism vs Shanxi Loongs Fenjiu (ALAN)
-https://live3979.zundrixmediapipeline.com/live/channel25.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gx7lm73tevwr2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 05/12 🏀 Fujian Jinjiang Tourism vs Shanxi Loongs Fenjiu (HD ALAN)
-https://live2.streamhaulcdn.com/livecdn/channel-25.flv?auth_key=3000001796475129-0-0-278b648d67db98e1f52808703c003b52
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/318q6jfy5dzro9j/image/small" group-title="Xôi Lạc Z TV" , 🟢 17:10 05/12 🥎 Thomas Faurel vs Geoffrey Blancaneaux (VIC)
-https://live3979.zundrixmediapipeline.com/live/channel32.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/318q6jfy5dzro9j/image/small" group-title="Xôi Lạc Z TV" , 🟢 17:10 05/12 🥎 Thomas Faurel vs Geoffrey Blancaneaux (HD VIC)
-https://live2.streamhaulcdn.com/livecdn/channel-32.flv?auth_key=3000001796475136-0-0-b3cb0cadfc132ca11c0ed37f2ceffc56
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/zp5rzdhjx155q82/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:00 05/12 🏐 Quân Đội vs LP Bank Ninh Bình (TYSON)
-https://live3979.zundrixmediapipeline.com/live/channel33.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/zp5rzdhjx155q82/image/small" group-title="Xôi Lạc Z TV" , 🟢 19:00 05/12 🏐 Quân Đội vs LP Bank Ninh Bình (HD TYSON)
-https://live2.streamhaulcdn.com/livecdn/channel-33.flv?auth_key=3000001796475142-0-0-9cab84c48d59fb6e568c6c88d6120129
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ AFC Bournemouth vs Hull City (MAX)
-https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=c3421cc7c23f87d710cbe19217fe74f0&wsABSTime=1796518345
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ AFC Bournemouth vs Hull City (TOM)
-https://live2.streamhaulcdn.com/livecdn/channel-4.flv?auth_key=3000001796475147-0-0-e37f7b07094daf57535d1b9f76c14461
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ AFC Bournemouth vs Hull City (TOM)
-https://live3979.zundrixmediapipeline.com/live/channel4.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ AFC Bournemouth vs Hull City (FULL HD MAX)
-https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001796475152-0-0-9042ec793522d783c5165d659c988b1a
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Leeds United vs Ipswich Town (NICK)
-https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=71c76dcf36e223b60f04d51c0274ad76&wsABSTime=1796518355
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Leeds United vs Ipswich Town (KEN)
-https://live2.streamhaulcdn.com/livecdn/channel-18.flv?auth_key=3000001796475158-0-0-90dde946575828ec431739c92189d0f4
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Leeds United vs Ipswich Town (KEN)
-https://live3979.zundrixmediapipeline.com/live/channel18.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Leeds United vs Ipswich Town (FULL HD NICK)
-https://live2.streamhaulcdn.com/livecdn/channel-5.flv?auth_key=3000001796475162-0-0-084f0cf825461346d7769af0a682b66b
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Manchester United vs Coventry City (ROY)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Brentford vs Manchester City (ROY)
 https://live3979.zundrixmediapipeline.com/live/channel1.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Manchester United vs Coventry City (HD ROY)
-https://live2.streamhaulcdn.com/livecdn/channel-1.flv?auth_key=3000001796475166-0-0-97e02e1a33e102bfb0c0e00f9bcd4441
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Brentford vs Manchester City (HD ROY)
+https://live2.streamhaulcdn.com/livecdn/channel-1.flv?auth_key=3000001796504757-0-0-a766364162516dd14832c8f60077e503
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Manchester United vs Coventry City (RIO)
-https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=729451633321337d7afb3da4451ec877&wsABSTime=1796518367
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Brentford vs Manchester City (MIKE)
+https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=20482c30430ca1baedce8c8fe95c47c2&wsABSTime=1796547959
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Manchester United vs Coventry City (HD RIO)
-https://live2.streamhaulcdn.com/livecdn/channel-16.flv?auth_key=3000001796475170-0-0-f4bd0e9ddd6d28439cdbea3f5cbf30d3
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Brentford vs Manchester City (HD MIKE)
+https://live2.streamhaulcdn.com/livecdn/channel-3.flv?auth_key=3000001796504777-0-0-0993032e62baf624922922a7090881e6
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Manchester United vs Coventry City (ASTRA)
-https://live3979.zundrixmediapipeline.com/live/channel11.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Brentford vs Manchester City (BRADY)
+https://live3979.zundrixmediapipeline.com/live/channel15.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 ⚽ Manchester United vs Coventry City (HD ASTRA)
-https://live2.streamhaulcdn.com/livecdn/channel-11.flv?auth_key=3000001796475175-0-0-af8579c47704682a0272db1313158394
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Brentford vs Manchester City (HD BRADY)
+https://live2.streamhaulcdn.com/livecdn/channel-15.flv?auth_key=3000001796504781-0-0-15eca6bfeb74e7a9e84f3c4d5e5f2657
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Barcelona vs RC Celta (NICK)
+https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=784ca400104a85fa6e10931be8940016&wsABSTime=1796547986
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Barcelona vs RC Celta (FABIO)
+https://live2.streamhaulcdn.com/livecdn/channel-2.flv?auth_key=3000001796504788-0-0-5e5bfdfd8add98f38ecf2ad900167c79
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Barcelona vs RC Celta (FABIO)
+https://live3979.zundrixmediapipeline.com/live/channel2.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Barcelona vs RC Celta (FULL HD NICK)
+https://live2.streamhaulcdn.com/livecdn/channel-5.flv?auth_key=3000001796504792-0-0-ab98eead822c5bf8573a96a637341196
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv3zrz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:00 06/12 ⚽ AZ Alkmaar vs PSV Eindhoven (LOGAN)
+https://live3979.zundrixmediapipeline.com/live/channel23.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv3zrz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:00 06/12 ⚽ AZ Alkmaar vs PSV Eindhoven (HD LOGAN)
+https://live2.streamhaulcdn.com/livecdn/channel-23.flv?auth_key=3000001796504797-0-0-10d166a5706f2d68af61f1c36d647c38
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhylpqvy9/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:30 06/12 ⚽ Hannover 96 vs Hertha Berlin (TONI)
+https://live3979.zundrixmediapipeline.com/live/channel9.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhylpqvy9/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:30 06/12 ⚽ Hannover 96 vs Hertha Berlin (HD TONI)
+https://live2.streamhaulcdn.com/livecdn/channel-9.flv?auth_key=3000001796504803-0-0-2cc0ee86beddc16b95bbd331d4ce916c
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hd55rz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:30 06/12 ⚽ FC Zurich vs Lugano (POLO)
+https://live3979.zundrixmediapipeline.com/live/channel10.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hd55rz84/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:30 06/12 ⚽ FC Zurich vs Lugano (HD POLO)
+https://live2.streamhaulcdn.com/livecdn/channel-10.flv?auth_key=3000001796504809-0-0-52809b04527279289e30b3b5069ad99b
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6ner8k0/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ AS Monaco vs Angers (HIRO)
+https://live3979.zundrixmediapipeline.com/live/channel14.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergph6ner8k0/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ AS Monaco vs Angers (HD HIRO)
+https://live2.streamhaulcdn.com/livecdn/channel-14.flv?auth_key=3000001796504815-0-0-96707027c7b0d362b8a7573b4bb48c7b
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4jjryox/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ RC Lens vs Le Havre FC (ZANE)
+https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=d554293e4bf92a50ff9b6e193e61a16f&wsABSTime=1796548018
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4jjryox/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ RC Lens vs Le Havre FC (HD ZANE)
+https://live2.streamhaulcdn.com/livecdn/channel-22.flv?auth_key=3000001796504821-0-0-a5a6d95f1c657ef3245270c885c042e2
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9nvq82w/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ Paris FC vs Le Mans (BEE)
+https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=667a0b28073198ce7266f37184c65442&wsABSTime=1796548026
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9nvq82w/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ Paris FC vs Le Mans (HD BEE)
+https://live2.streamhaulcdn.com/livecdn/channel-8.flv?auth_key=3000001796504828-0-0-68891b97629152822a8cedc1b00a4fa8
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhd66ql07/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ Strasbourg vs Lorient (XMEN)
+https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=3a9110ee7efb2da8b23dfb20ea9748f1&wsABSTime=1796548032
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zhd66ql07/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:45 06/12 ⚽ Strasbourg vs Lorient (HD XMEN)
+https://live2.streamhaulcdn.com/livecdn/channel-13.flv?auth_key=3000001796504834-0-0-b0490be01104f3e1dc2963760524db23
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh9y4r1ge/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Fortuna Sittard vs PEC Zwolle (KEN)
+https://live3979.zundrixmediapipeline.com/live/channel18.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh9y4r1ge/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 06/12 ⚽ Fortuna Sittard vs PEC Zwolle (HD KEN)
+https://live2.streamhaulcdn.com/livecdn/channel-18.flv?auth_key=3000001796504839-0-0-902a7b318ffad951ddab5ee8f6f5e546
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/jednm9ktl5gryox/image/small" group-title="Xôi Lạc Z TV" , 07:30 06/12 🏀 Detroit Pistons vs Boston Celtics (TOMMY)
-https://live2.pro2cdnlive.com/live/channel29.flv
+https://live3979.zundrixmediapipeline.com/live/channel29.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/jednm9ktl5gryox/image/small" group-title="Xôi Lạc Z TV" , 07:30 06/12 🏀 Detroit Pistons vs Boston Celtics (HD TOMMY)
-https://live2.pro2cdnlive.com/live/channel-29.flv
+https://live2.streamhaulcdn.com/livecdn/channel-29.flv?auth_key=3000001796504846-0-0-11d38b24ac6b94b7b06e977d6d1a5a2c
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/p4jwq25tdgxq0ve/image/small" group-title="Xôi Lạc Z TV" , 10:00 06/12 🏀 Portland Trail Blazers vs Memphis Grizzlies (KOBE)
 https://live2.pro2cdnlive.com/live/channel27.flv
@@ -150,51 +102,21 @@ https://live2.pro2cdnlive.com/live/channel29.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/4zp5rzkt95zr82w/image/small" group-title="Xôi Lạc Z TV" , 11:00 06/12 🏀 Melbourne United vs Brisbane Bullets (HD TOMMY)
 https://live2.pro2cdnlive.com/live/channel-29.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/l7oqdwfez0zr510/image/small" group-title="Xôi Lạc Z TV" , 21:00 05/12 🥎 Aliona Falei vs Zhang Shuai (VIC)
-https://live3979.zundrixmediapipeline.com/live/channel32.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gx7lm73tdzlr2wd/image/small" group-title="Xôi Lạc Z TV" , 12:00 06/12 🏀 Suwon Sonicboom vs Busan KCC Egis (ALAN)
+https://live2.pro2cdnlive.com/live/channel25.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/l7oqdwfez0zr510/image/small" group-title="Xôi Lạc Z TV" , 21:00 05/12 🥎 Aliona Falei vs Zhang Shuai (HD VIC)
-https://live2.streamhaulcdn.com/livecdn/channel-32.flv?auth_key=3000001796475187-0-0-ff240a2bb34bc4d2e29c21bf60135e93
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gx7lm73tdzlr2wd/image/small" group-title="Xôi Lạc Z TV" , 12:00 06/12 🏀 Suwon Sonicboom vs Busan KCC Egis (HD ALAN)
+https://live2.pro2cdnlive.com/live/channel-25.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/j1l4rjdh7e8r7vx/image/small" group-title="Xôi Lạc Z TV" , 22:30 05/12 🏐 Ziraat Bankasi vs Halkbank (TYSON)
-https://live3979.zundrixmediapipeline.com/live/channel33.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z318q6ntpwgmo9j/image/small" group-title="Xôi Lạc Z TV" , 13:00 06/12 🏀 Sydney Kings vs Perth Wildcats (KOBE)
+https://live2.pro2cdnlive.com/live/channel27.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/j1l4rjdh7e8r7vx/image/small" group-title="Xôi Lạc Z TV" , 22:30 05/12 🏐 Ziraat Bankasi vs Halkbank (HD TYSON)
-https://live2.streamhaulcdn.com/livecdn/channel-33.flv?auth_key=3000001796475193-0-0-6b5462c587c2a2e9a5da9b35d6fa70b4
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z318q6ntpwgmo9j/image/small" group-title="Xôi Lạc Z TV" , 13:00 06/12 🏀 Sydney Kings vs Perth Wildcats (HD KOBE)
+https://live2.pro2cdnlive.com/live/channel-27.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/1l4rjevu6o0km7v/image/small" group-title="Xôi Lạc Z TV" , 21:00 05/12 🎮 Movistar KOI vs Karmine Corp (MARTY)
-https://live3979.zundrixmediapipeline.com/live/channel30.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/e4wyrn1t1woq86p/image/small" group-title="Xôi Lạc Z TV" , 14:30 06/12 🏀 Wonju Dongbu Promy vs Ulsan Phoebus (TOMMY)
+https://live2.pro2cdnlive.com/live/channel29.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/1l4rjevu6o0km7v/image/small" group-title="Xôi Lạc Z TV" , 21:00 05/12 🎮 Movistar KOI vs Karmine Corp (HD MARTY)
-https://live2.streamhaulcdn.com/livecdn/channel-30.flv?auth_key=3000001796475199-0-0-88bd5ec2c8c9a86ace41e6dd339751c2
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/ednm926hknxzryo/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 🎮 G2 Esports vs Movistar KOI (MARTY)
-https://live3979.zundrixmediapipeline.com/live/channel30.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/ednm926hknxzryo/image/small" group-title="Xôi Lạc Z TV" , 22:00 05/12 🎮 G2 Esports vs Movistar KOI (HD MARTY)
-https://live2.streamhaulcdn.com/livecdn/channel-30.flv?auth_key=3000001796475204-0-0-4a90d60e8333f6cea762681ef044fe4b
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3x7jqoj/image/small" group-title="Xôi Lạc Z TV" , 23:00 05/12 🎮 France vs Spain (MARTY)
-https://live3979.zundrixmediapipeline.com/live/channel30.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3x7jqoj/image/small" group-title="Xôi Lạc Z TV" , 23:00 05/12 🎮 France vs Spain (HD MARTY)
-https://live2.streamhaulcdn.com/livecdn/channel-30.flv?auth_key=3000001796475210-0-0-3acd37f57be7ac9b1764023cab4eb51f
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/4jwq2eku42pkq0v/image/small" group-title="Xôi Lạc Z TV" , 00:00 06/12 🎮 T1 vs Karmine Corp (MARTY)
-https://live2.pro2cdnlive.com/live/channel30.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/4jwq2eku42pkq0v/image/small" group-title="Xôi Lạc Z TV" , 00:00 06/12 🎮 T1 vs Karmine Corp (HD MARTY)
-https://live2.pro2cdnlive.com/live/channel-30.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/4jwq2eku42pkq0v/image/small" group-title="Xôi Lạc Z TV" , 01:00 06/12 🎮 T1 vs G2 Esports (MARTY)
-https://live2.pro2cdnlive.com/live/channel30.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/4jwq2eku42pkq0v/image/small" group-title="Xôi Lạc Z TV" , 01:00 06/12 🎮 T1 vs G2 Esports (HD MARTY)
-https://live2.pro2cdnlive.com/live/channel-30.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/4jwq2eku42pkq0v/image/small" group-title="Xôi Lạc Z TV" , 02:00 06/12 🎮 T1 vs Movistar KOI (MARTY)
-https://live2.pro2cdnlive.com/live/channel30.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/4jwq2eku42pkq0v/image/small" group-title="Xôi Lạc Z TV" , 02:00 06/12 🎮 T1 vs Movistar KOI (HD MARTY)
-https://live2.pro2cdnlive.com/live/channel-30.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/e4wyrn1t1woq86p/image/small" group-title="Xôi Lạc Z TV" , 14:30 06/12 🏀 Wonju Dongbu Promy vs Ulsan Phoebus (HD TOMMY)
+https://live2.pro2cdnlive.com/live/channel-29.flv
 
