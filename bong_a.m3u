@@ -1,46 +1,28 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/8y39mp4t8dkmojx/image/small" group-title="Xôi Lạc Z TV" , 🟢 06:00 21/12 🏀 Miami Heat vs Sacramento Kings (KOBE)
-https://live2.pro2cdnlive.com/live/channel27.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3ew4mojx/image/small" group-title="Xôi Lạc Z TV" , 🟢 07:00 21/12 ⚽ Municipal vs Xelaju MC (JEAN)
+https://live2.pro2cdnlive.com/live/channel7.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/8y39mp4t8dkmojx/image/small" group-title="Xôi Lạc Z TV" , 🟢 06:00 21/12 🏀 Miami Heat vs Sacramento Kings (HD KOBE)
-https://live2686.quazrixlivedelivery.com/livecdn/channel-27.flv?auth_key=3000001797807040-0-0-55d16deec96304b64db955d91a7ca8cb
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3ew4mojx/image/small" group-title="Xôi Lạc Z TV" , 🟢 07:00 21/12 ⚽ Municipal vs Xelaju MC (HD JEAN)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001797816937-0-0-a78bd47fbf24106467c6134b2bce31d2
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh40zeql07/image/small" group-title="Xôi Lạc Z TV" , 🟢 05:00 21/12 ⚽ Boca vs Amigos de Tevez (POLO)
-https://live200.kravonstreamdelivery.com/live/channel10.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9vjxm8xtoezq6od/image/small" group-title="Xôi Lạc Z TV" , 🟢 07:00 21/12 🏀 Atlanta Hawks vs Oklahoma City Thunder (ALAN)
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh40zeql07/image/small" group-title="Xôi Lạc Z TV" , 🟢 05:00 21/12 ⚽ Boca vs Amigos de Tevez (HD POLO)
-https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797807068-0-0-d8b5b26e6aba460501bb28ac028118b6
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9vjxm8xtoezq6od/image/small" group-title="Xôi Lạc Z TV" , 🟢 07:00 21/12 🏀 Atlanta Hawks vs Oklahoma City Thunder (HD ALAN)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001797816964-0-0-97f3825cf88476d1405524824373d01a
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gx7lm73tdjlr2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 04:00 21/12 🏀 Memphis Grizzlies vs Phoenix Suns (TOMMY)
-https://live200.kravonstreamdelivery.com/live/channel29.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9k82re8td2nrepz/image/small" group-title="Xôi Lạc Z TV" , 🟢 08:00 21/12 🏀 Milwaukee Bucks vs Golden State Warriors (TOMMY)
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gx7lm73tdjlr2wd/image/small" group-title="Xôi Lạc Z TV" , 🟢 04:00 21/12 🏀 Memphis Grizzlies vs Phoenix Suns (HD TOMMY)
-https://live2686.quazrixlivedelivery.com/livecdn/channel-29.flv?auth_key=3000001797807081-0-0-3558a60d25e8175ebd58ebb63154c117
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/dj2ryy6tkwoer1z/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:00 21/12 🎮 Bubliki vs ⁠Francesinhas (MARTY)
-https://live200.kravonstreamdelivery.com/live/channel30.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/dj2ryy6tkwoer1z/image/small" group-title="Xôi Lạc Z TV" , 🟢 02:00 21/12 🎮 Bubliki vs ⁠Francesinhas (HD MARTY)
-https://live2686.quazrixlivedelivery.com/livecdn/channel-30.flv?auth_key=3000001797807086-0-0-7523fdddb92d02ce7d3b456e2564654b
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9vjxm8xtoezq6od/image/small" group-title="Xôi Lạc Z TV" , 07:00 21/12 🏀 Atlanta Hawks vs Oklahoma City Thunder (ALAN)
-https://live200.kravonstreamdelivery.com/live/channel25.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9vjxm8xtoezq6od/image/small" group-title="Xôi Lạc Z TV" , 07:00 21/12 🏀 Atlanta Hawks vs Oklahoma City Thunder (HD ALAN)
-https://live2686.quazrixlivedelivery.com/livecdn/channel-25.flv?auth_key=3000001797807092-0-0-94c8497a39b4c9f112adaf4601451206
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9k82re8td2nrepz/image/small" group-title="Xôi Lạc Z TV" , 08:00 21/12 🏀 Milwaukee Bucks vs Golden State Warriors (TOMMY)
-https://live200.kravonstreamdelivery.com/live/channel29.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9k82re8td2nrepz/image/small" group-title="Xôi Lạc Z TV" , 08:00 21/12 🏀 Milwaukee Bucks vs Golden State Warriors (HD TOMMY)
-https://live2686.quazrixlivedelivery.com/livecdn/channel-29.flv?auth_key=3000001797807096-0-0-a9dd4f39878b7ae2134407b4a9da248a
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9k82re8td2nrepz/image/small" group-title="Xôi Lạc Z TV" , 🟢 08:00 21/12 🏀 Milwaukee Bucks vs Golden State Warriors (HD TOMMY)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001797816974-0-0-db80b3b3e60df9ad82967f0bb3365175
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/d23xmv1tzy3mg8n/image/small" group-title="Xôi Lạc Z TV" , 10:00 21/12 🏀 Los Angeles Clippers vs Indiana Pacers (ALAN)
-https://live2.pro2cdnlive.com/live/channel25.flv
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/d23xmv1tzy3mg8n/image/small" group-title="Xôi Lạc Z TV" , 10:00 21/12 🏀 Los Angeles Clippers vs Indiana Pacers (HD ALAN)
-https://live2.pro2cdnlive.com/live/channel-25.flv
+https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001797816981-0-0-16b8ffacaff416d64178e964d2a2e59c
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/3glrwjhwjdydqdy/image/small" group-title="Xôi Lạc Z TV" , 13:00 21/12 🏐 Đà Nẵng vs Quân Khu 3 (TYSON)
 https://live2.pro2cdnlive.com/live/channel33.flv
