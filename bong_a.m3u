@@ -1,11 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh1yenm0ve/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 25/12 ⚽ Tru-Juice FC vs Montego Bay Utd (OLER)
-https://live2.pro2cdnlive.com/live/channel28.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh1yenm0ve/image/small" group-title="Xôi Lạc Z TV" , 🟢 03:00 25/12 ⚽ Tru-Juice FC vs Montego Bay Utd (HD OLER)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798148138-0-0-4a2bcdb54b45bb04bfb3d60e8d6d1607
-
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghynwr6od/image/small" group-title="Xôi Lạc Z TV" , 14:30 25/12 ⚽ PVF Việt Nam U19 vs Thanh Hoa U19 (ASTRA)
 https://live2.pro2cdnlive.com/live/channel11.flv
 
@@ -48,11 +42,17 @@ https://live2.pro2cdnlive.com/live/channel12.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4974moep/image/small" group-title="Xôi Lạc Z TV" , 18:30 25/12 ⚽ Nassaji Mazandaran vs Sanat-Naft (HD JOHAN)
 https://live2.pro2cdnlive.com/live/channel-12.flv
 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2ghk456m0ve/image/small" group-title="Xôi Lạc Z TV" , 19:00 25/12 ⚽ Chainat FC vs BEC Tero Sasana (FELIX)
+https://live2.pro2cdnlive.com/live/channel24.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2ghk456m0ve/image/small" group-title="Xôi Lạc Z TV" , 19:00 25/12 ⚽ Chainat FC vs BEC Tero Sasana (HD FELIX)
+https://live2.pro2cdnlive.com/live/channel-24.flv
+
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9dn1m17tdx0moep/image/small" group-title="Xôi Lạc Z TV" , 12:00 25/12 🏀 Goyang Sono vs Ulsan Phoebus (TOMMY)
 https://live2.pro2cdnlive.com/live/channel29.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9dn1m17tdx0moep/image/small" group-title="Xôi Lạc Z TV" , 12:00 25/12 🏀 Goyang Sono vs Ulsan Phoebus (HD TOMMY)
-https://live2.pro2cdnlive.com/live/channel-29.flv
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798162547-0-0-bdd3797a671d8960694624868655106e
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/e4wyrn1t1yoq86p/image/small" group-title="Xôi Lạc Z TV" , 14:30 25/12 🏀 Seoul SK Knights vs Seoul Thunders (ALAN)
 https://live2.pro2cdnlive.com/live/channel25.flv
@@ -121,10 +121,10 @@ https://live2.pro2cdnlive.com/live/channel29.flv
 https://live2.pro2cdnlive.com/live/channel-29.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/8yomojf0njgq0j6/image/small" group-title="Xôi Lạc Z TV" , 12:00 25/12 🥎 Aryna Sabalenka vs Naomi Osaka (VIC)
-https://live2.pro2cdnlive.com/live/channel32.flv
+https://live1080.nyxelledgepipeline.com/live/channel32.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/8yomojf0njgq0j6/image/small" group-title="Xôi Lạc Z TV" , 12:00 25/12 🥎 Aryna Sabalenka vs Naomi Osaka (HD VIC)
-https://live2.pro2cdnlive.com/live/channel-32.flv
+https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798162587-0-0-a7fa4bc50867ce34790ceb67645951c8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/2y8m4vfjjg8ml07/image/small" group-title="Xôi Lạc Z TV" , 16:30 25/12 🥎 Iga Swiatek vs Jasmine Paolini (VIC)
 https://live2.pro2cdnlive.com/live/channel32.flv
