@@ -1,100 +1,16 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="Bóng đá" , 🟢 00:30 27/12 ⚽ Hull City vs Liverpool (ROY)
-https://live2.pro2cdnlive.com/live/channel1.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="Bóng đá" , 🟢 00:30 27/12 ⚽ Hull City vs Liverpool (HD ROY)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798311937-0-0-794b947662b4a9ecbe3cbafdd982d9d4
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="Bóng đá" , 🟢 00:30 27/12 ⚽ Hull City vs Liverpool (NICK)
-https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=487277e7d322d470751669be72d72a61&wsABSTime=1798355158
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="Bóng đá" , 🟢 00:30 27/12 ⚽ Hull City vs Liverpool (HD NICK)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001798311963-0-0-7129d02991dbcc0b8adc3b34df43efac
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="Bóng đá" , 🟢 00:30 27/12 ⚽ Hull City vs Liverpool (MAX)
-https://live1080.nyxelledgepipeline.com/live/channel6.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="Bóng đá" , 🟢 00:30 27/12 ⚽ Hull City vs Liverpool (HD MAX)
-https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=3b95771f882d7066aad3e32265fa92af&wsABSTime=1798355169
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhgn9qvy9/image/small" group-title="Bóng đá" , 🟢 00:15 27/12 ⚽ Oud-Heverlee vs KVC Westerlo (FILIP)
-https://live1080.nyxelledgepipeline.com/live/channel19.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhgn9qvy9/image/small" group-title="Bóng đá" , 🟢 00:15 27/12 ⚽ Oud-Heverlee vs KVC Westerlo (HD FILIP)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798311974-0-0-2df1e36e66a87fecf09265d2d882a330
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hde1qo9j/image/small" group-title="Bóng đá" , 🟢 00:45 27/12 ⚽ Kilmarnock F.C. vs Rangers F.C. (FELIX)
-https://live1080.nyxelledgepipeline.com/live/channel24.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hde1qo9j/image/small" group-title="Bóng đá" , 🟢 00:45 27/12 ⚽ Kilmarnock F.C. vs Rangers F.C. (HD FELIX)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001798311980-0-0-3559543b5c9412fd8529243ffc466379
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4z11m0ve/image/small" group-title="Bóng đá" , 🟢 01:00 27/12 ⚽ Moghreb Tetouan vs AS FAR Rabat (KEN)
-https://live1080.nyxelledgepipeline.com/live/channel18.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4z11m0ve/image/small" group-title="Bóng đá" , 🟢 01:00 27/12 ⚽ Moghreb Tetouan vs AS FAR Rabat (HD KEN)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798311986-0-0-8da14aababa6407bbd1486482ef41626
-
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh692pm7vx/image/small" group-title="Bóng đá" , 🟢 09:00 20/12 ⚽ Cartagines Deportiva vs LD Alajuelense (POLO)
-https://live1080.nyxelledgepipeline.com/live/channel10.flv
+https://live2.pro2cdnlive.com/live/channel10.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh692pm7vx/image/small" group-title="Bóng đá" , 🟢 09:00 20/12 ⚽ Cartagines Deportiva vs LD Alajuelense (HD POLO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798311991-0-0-3a6445a08576bd3fabadb0eee89f0387
+https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798326334-0-0-6684f61bbaf3fd287b09d89c0c32f2a8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gpxwrx5twy8qyk0/image/small" group-title="Bóng đá" , 🟢 01:00 27/12 🏀 Washington Wizards vs Portland Trail Blazers (ALAN)
-https://live1080.nyxelledgepipeline.com/live/channel25.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z8yomovtj1jq0j6/image/small" group-title="Bóng đá" , 🟢 05:00 27/12 🏀 Utah Jazz vs Indiana Pacers (KOBE)
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/gpxwrx5twy8qyk0/image/small" group-title="Bóng đá" , 🟢 01:00 27/12 🏀 Washington Wizards vs Portland Trail Blazers (HD ALAN)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798311998-0-0-ba1cc4f31073f1acb6af579f01ce9f94
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/8y39mpwhgo0qojx/image/small" group-title="Bóng đá" , 🟢 00:00 27/12 🏐 Politechnika Lublin vs Zawiercie (TYSON)
-https://live1080.nyxelledgepipeline.com/live/channel33.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/8y39mpwhgo0qojx/image/small" group-title="Bóng đá" , 🟢 00:00 27/12 🏐 Politechnika Lublin vs Zawiercie (HD TYSON)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-33.flv?auth_key=3000001798312002-0-0-8f5e05adfbd00a2b7e54909b989d6cee
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/6ypq3e3u02demd7/image/small" group-title="Bóng đá" , 🟢 02:00 27/12 🎮 Arctic Pandas vs ⁠Francesinhas (MARTY)
-https://live1080.nyxelledgepipeline.com/live/channel30.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/6ypq3e3u02demd7/image/small" group-title="Bóng đá" , 🟢 02:00 27/12 🎮 Arctic Pandas vs ⁠Francesinhas (HD MARTY)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-30.flv?auth_key=3000001798312008-0-0-e05f18a1e21551376857525b9d349397
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="Bóng đá" , 🟡 03:00 27/12 ⚽ Newcastle United vs Manchester City (ROY)
-https://live1080.nyxelledgepipeline.com/live/channel1.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="Bóng đá" , 🟡 03:00 27/12 ⚽ Newcastle United vs Manchester City (HD ROY)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798312014-0-0-3b5aa0a6340259a0ae763d7b52570c7f
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="Bóng đá" , 🟡 03:00 27/12 ⚽ Newcastle United vs Manchester City (FABIO)
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=569a77479fa0c024c73d3f0b26c52959&wsABSTime=1798355215
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="Bóng đá" , 🟡 03:00 27/12 ⚽ Newcastle United vs Manchester City (HD FABIO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798312017-0-0-9a004d06292f56403ab5c06b990fd37a
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="Bóng đá" , 🟡 03:00 27/12 ⚽ Newcastle United vs Manchester City (BRADY)
-https://live1080.nyxelledgepipeline.com/live/channel15.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="Bóng đá" , 🟡 03:00 27/12 ⚽ Newcastle United vs Manchester City (HD BRADY)
-https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=2eb2e83dc0f3ff9c6e9253a0539e3743&wsABSTime=1798355222
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8gh6x6r6od/image/small" group-title="Bóng đá" , 🟡 02:45 27/12 ⚽ RAAL La Louvière vs SK Beveren (ASTRA)
-https://live1080.nyxelledgepipeline.com/live/channel11.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8gh6x6r6od/image/small" group-title="Bóng đá" , 🟡 02:45 27/12 ⚽ RAAL La Louvière vs SK Beveren (HD ASTRA)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798312027-0-0-49a64d73227b8a5009b1b620672968dc
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h1n1q86p/image/small" group-title="Bóng đá" , 🟡 02:45 27/12 ⚽ Standard Liege vs Union SG (RIO)
-https://live1080.nyxelledgepipeline.com/live/channel16.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4h1n1q86p/image/small" group-title="Bóng đá" , 🟡 02:45 27/12 ⚽ Standard Liege vs Union SG (HD RIO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798312034-0-0-52415ddff6cb9df5a250553280e8f913
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh2jz5qvy9/image/small" group-title="Bóng đá" , 🟡 03:00 27/12 ⚽ CODM Meknes vs Maghreb Fez (SILVA)
-https://live1080.nyxelledgepipeline.com/live/channel20.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh2jz5qvy9/image/small" group-title="Bóng đá" , 🟡 03:00 27/12 ⚽ CODM Meknes vs Maghreb Fez (HD SILVA)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798312039-0-0-c66242a644b5cc69042d5715e5de3034
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z8yomovtj1jq0j6/image/small" group-title="Bóng đá" , 🟢 05:00 27/12 🏀 Utah Jazz vs Indiana Pacers (HD KOBE)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798326361-0-0-134bdb614485843c27b0cbafd246fada
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhjv8qg8n/image/small" group-title="Bóng đá" , 11:10 27/12 ⚽ Kashiwa Reysol vs Gamba Osaka (XMEN)
 https://live2.pro2cdnlive.com/live/channel13.flv
@@ -126,35 +42,47 @@ https://live2.pro2cdnlive.com/live/channel19.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hw29eqdyj/image/small" group-title="Bóng đá" , 14:00 27/12 ⚽ Melbourne City vs Auckland FC (HD FILIP)
 https://live2.pro2cdnlive.com/live/channel-19.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9vjxm8xtoezq6od/image/small" group-title="Bóng đá" , 03:30 27/12 🏀 Atlanta Hawks vs Charlotte Hornets (ALAN)
-https://live1080.nyxelledgepipeline.com/live/channel25.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4hex4dq86p/image/small" group-title="Bóng đá" , 15:30 27/12 ⚽ Bhayangkara Presisi vs Persik Kediri (RAVEN)
+https://live2.pro2cdnlive.com/live/channel21.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9vjxm8xtoezq6od/image/small" group-title="Bóng đá" , 03:30 27/12 🏀 Atlanta Hawks vs Charlotte Hornets (HD ALAN)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798312055-0-0-22103ff7ea1d644bf84a1b5bf0e33431
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4hex4dq86p/image/small" group-title="Bóng đá" , 15:30 27/12 ⚽ Bhayangkara Presisi vs Persik Kediri (HD RAVEN)
+https://live2.pro2cdnlive.com/live/channel-21.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z8yomovtj1jq0j6/image/small" group-title="Bóng đá" , 05:00 27/12 🏀 Utah Jazz vs Indiana Pacers (KOBE)
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small" group-title="Bóng đá" , 16:00 27/12 ⚽ Adelaide United vs Central Coast Mariners (MAX)
+https://live2.pro2cdnlive.com/live/channel6.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z8yomovtj1jq0j6/image/small" group-title="Bóng đá" , 05:00 27/12 🏀 Utah Jazz vs Indiana Pacers (HD KOBE)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798312062-0-0-515f705983e89d7890ab2e3bac09bd92
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small" group-title="Bóng đá" , 16:00 27/12 ⚽ Adelaide United vs Central Coast Mariners (HD MAX)
+https://live2.pro2cdnlive.com/live/channel-6.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/v2y8m4ptd5eml07/image/small" group-title="Bóng đá" , 07:00 27/12 🏀 Orlando Magic vs Toronto Raptors (LUCAS)
-https://live2.pro2cdnlive.com/live/channel31.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh61z5m7vx/image/small" group-title="Bóng đá" , 18:00 27/12 ⚽ Chonburi FC vs Sukhothai FC (MIKE)
+https://live2.pro2cdnlive.com/live/channel3.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/v2y8m4ptd5eml07/image/small" group-title="Bóng đá" , 07:00 27/12 🏀 Orlando Magic vs Toronto Raptors (HD LUCAS)
-https://live2.pro2cdnlive.com/live/channel-31.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh61z5m7vx/image/small" group-title="Bóng đá" , 18:00 27/12 ⚽ Chonburi FC vs Sukhothai FC (HD MIKE)
+https://live2.pro2cdnlive.com/live/channel-3.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phoo5lm2wd/image/small" group-title="Bóng đá" , 18:00 27/12 ⚽ Ratchaburi vs Rasisalai United (ZANE)
+https://live2.pro2cdnlive.com/live/channel22.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phoo5lm2wd/image/small" group-title="Bóng đá" , 18:00 27/12 ⚽ Ratchaburi vs Rasisalai United (HD ZANE)
+https://live2.pro2cdnlive.com/live/channel-22.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/v2y8m4ptd5eml07/image/small" group-title="Bóng đá" , 🟡 07:00 27/12 🏀 Orlando Magic vs Toronto Raptors (LUCAS)
+https://live1080.nyxelledgepipeline.com/live/channel31.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/v2y8m4ptd5eml07/image/small" group-title="Bóng đá" , 🟡 07:00 27/12 🏀 Orlando Magic vs Toronto Raptors (HD LUCAS)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-31.flv?auth_key=3000001798326383-0-0-94fca5ba5e317a3b761c2fa5c93c6403
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kjw2r02tdkkqz84/image/small" group-title="Bóng đá" , 08:00 27/12 🏀 Chicago Bulls vs Detroit Pistons (TOMMY)
-https://live2.pro2cdnlive.com/live/channel29.flv
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kjw2r02tdkkqz84/image/small" group-title="Bóng đá" , 08:00 27/12 🏀 Chicago Bulls vs Detroit Pistons (HD TOMMY)
-https://live2.pro2cdnlive.com/live/channel-29.flv
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798326390-0-0-b59051e04130f30e2390e7f3ab40c7cf
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/4zp5rzkte37r82w/image/small" group-title="Bóng đá" , 08:00 27/12 🏀 Dallas Mavericks vs Phoenix Suns (KOBE)
-https://live2.pro2cdnlive.com/live/channel27.flv
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/4zp5rzkte37r82w/image/small" group-title="Bóng đá" , 08:00 27/12 🏀 Dallas Mavericks vs Phoenix Suns (HD KOBE)
-https://live2.pro2cdnlive.com/live/channel-27.flv
+https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798326397-0-0-0e59ca8d357cfcacfdb68e3bd3c29619
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/d23xmv1tzy3mg8n/image/small" group-title="Bóng đá" , 10:30 27/12 🏀 Los Angeles Clippers vs Memphis Grizzlies (TOMMY)
 https://live2.pro2cdnlive.com/live/channel29.flv
@@ -167,6 +95,30 @@ https://live2.pro2cdnlive.com/live/channel31.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/56ypq3ktjjomd7o/image/small" group-title="Bóng đá" , 11:00 27/12 🏀 lllawarra Hawks vs New Zealand Breakers (HD LUCAS)
 https://live2.pro2cdnlive.com/live/channel-31.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kn54ql7t672rvy9/image/small" group-title="Bóng đá" , 13:00 27/12 🏀 Brisbane Bullets vs Cairns Taipans (KOBE)
+https://live2.pro2cdnlive.com/live/channel27.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kn54ql7t672rvy9/image/small" group-title="Bóng đá" , 13:00 27/12 🏀 Brisbane Bullets vs Cairns Taipans (HD KOBE)
+https://live2.pro2cdnlive.com/live/channel-27.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/d23xmv1tz63mg8n/image/small" group-title="Bóng đá" , 14:30 27/12 🏀 Changwon LG Sakers vs Goyang Sono (TOMMY)
+https://live2.pro2cdnlive.com/live/channel29.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/d23xmv1tz63mg8n/image/small" group-title="Bóng đá" , 14:30 27/12 🏀 Changwon LG Sakers vs Goyang Sono (HD TOMMY)
+https://live2.pro2cdnlive.com/live/channel-29.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/1l4rjzt1w0ym7vx/image/small" group-title="Bóng đá" , 16:00 27/12 🏀 Taipei Taishin Mars vs New Taipei CTBC DEA (ALAN)
+https://live2.pro2cdnlive.com/live/channel25.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/1l4rjzt1w0ym7vx/image/small" group-title="Bóng đá" , 16:00 27/12 🏀 Taipei Taishin Mars vs New Taipei CTBC DEA (HD ALAN)
+https://live2.pro2cdnlive.com/live/channel-25.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/8yomojf0njgq0j6/image/small" group-title="Bóng đá" , 12:00 27/12 🥎 Aryna Sabalenka vs Mirra Andreeva (VIC)
+https://live2.pro2cdnlive.com/live/channel32.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/8yomojf0njgq0j6/image/small" group-title="Bóng đá" , 12:00 27/12 🥎 Aryna Sabalenka vs Mirra Andreeva (HD VIC)
+https://live2.pro2cdnlive.com/live/channel-32.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/dn1m12f1n4nqoep/image/small" group-title="Bóng đá" , 23:30 27/12 🥎 Daniil Medvedev vs Lorenzo Musetti (LUCAS)
 https://live2.pro2cdnlive.com/live/channel31.flv
@@ -198,9 +150,39 @@ https://live2.pro2cdnlive.com/live/channel33.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/zp5rzdhjzydgq82/image/small" group-title="Bóng đá" , 17:00 27/12 🏐 Vĩnh Long vs Đà Nẵng (HD TYSON)
 https://live2.pro2cdnlive.com/live/channel-33.flv
 
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/gpxwrxdh8wdmyk0/image/small" group-title="Bóng đá" , 20:00 27/12 🏐 Dinamo-Lo vs Chelyabinsk (VIC)
+https://live2.pro2cdnlive.com/live/channel32.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/gpxwrxdh8wdmyk0/image/small" group-title="Bóng đá" , 20:00 27/12 🏐 Dinamo-Lo vs Chelyabinsk (HD VIC)
+https://live2.pro2cdnlive.com/live/channel-32.flv
+
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/d23xmvzhj79qg8n/image/small" group-title="Bóng đá" , 21:30 27/12 🏐 Nữ Firenze vs Nữ Scandicci (TYSON)
 https://live2.pro2cdnlive.com/live/channel33.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/d23xmvzhj79qg8n/image/small" group-title="Bóng đá" , 21:30 27/12 🏐 Nữ Firenze vs Nữ Scandicci (HD TYSON)
 https://live2.pro2cdnlive.com/live/channel-33.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/v2y8m4whygzql07/image/small" group-title="Bóng đá" , 23:00 27/12 🏐 Nữ Vallefoglia vs Nữ Brescia (VIC)
+https://live2.pro2cdnlive.com/live/channel32.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/v2y8m4whygzql07/image/small" group-title="Bóng đá" , 23:00 27/12 🏐 Nữ Vallefoglia vs Nữ Brescia (HD VIC)
+https://live2.pro2cdnlive.com/live/channel-32.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/l7oqd9kbnv1jm51/image/small" group-title="Bóng đá" , 16:00 27/12 🎮 Omnipotence vs 7H (MARTY)
+https://live2.pro2cdnlive.com/live/channel30.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/l7oqd9kbnv1jm51/image/small" group-title="Bóng đá" , 16:00 27/12 🎮 Omnipotence vs 7H (HD MARTY)
+https://live2.pro2cdnlive.com/live/channel-30.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3le4qoj/image/small" group-title="Bóng đá" , 18:00 27/12 🎮 OIG vs PE (MARTY)
+https://live2.pro2cdnlive.com/live/channel30.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3le4qoj/image/small" group-title="Bóng đá" , 18:00 27/12 🎮 OIG vs PE (HD MARTY)
+https://live2.pro2cdnlive.com/live/channel-30.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/zp5rz5pfjnder82/image/small" group-title="Bóng đá" , 23:00 27/12 🎮 ITU Rangers vs BoostGate Esports (MARTY)
+https://live2.pro2cdnlive.com/live/channel30.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/zp5rz5pfjnder82/image/small" group-title="Bóng đá" , 23:00 27/12 🎮 ITU Rangers vs BoostGate Esports (HD MARTY)
+https://live2.pro2cdnlive.com/live/channel-30.flv
 
