@@ -1,178 +1,166 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzghjj3eq82w/image/small" group-title="Xôi Lạc Z TV" , 🟢 11:00 02/01 ⚽ Wellington Phoenix vs Newcastle Jets (FABIO)
-https://live2.pro2cdnlive.com/live/channel2.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:30 02/01 ⚽ Cagliari vs Genoa (BRADY)
+https://live2.pro2cdnlive.com/live/channel15.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzghjj3eq82w/image/small" group-title="Xôi Lạc Z TV" , 🟢 11:00 02/01 ⚽ Wellington Phoenix vs Newcastle Jets (HD FABIO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798861848-0-0-7f4365510fe48b1b061b1ef872f93dc9
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:30 02/01 ⚽ Cagliari vs Genoa (FILIP)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798889729-0-0-3bce16d99ac395031d37848d13acc752
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kn54ql7ty45rvy9/image/small" group-title="Xôi Lạc Z TV" , 🟢 08:30 02/01 🏀 Houston Rockets vs Dallas Mavericks (KOBE)
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:30 02/01 ⚽ Cagliari vs Genoa (FILIP)
+https://live1080.nyxelledgepipeline.com/live/channel19.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kn54ql7ty45rvy9/image/small" group-title="Xôi Lạc Z TV" , 🟢 08:30 02/01 🏀 Houston Rockets vs Dallas Mavericks (HD KOBE)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798861875-0-0-e34eaf220071d11f3ca8e29423f59a09
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:30 02/01 ⚽ Cagliari vs Genoa (FULL HD BRADY)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798889755-0-0-bba0c8022ef7271954f3e4b3ce7af6fc
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z8yomovtj1jq0j6/image/small" group-title="Xôi Lạc Z TV" , 🟢 09:30 02/01 🏀 Utah Jazz vs Boston Celtics (TOMMY)
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7vepr1ge/image/small" group-title="Xôi Lạc Z TV" , 🟢 17:00 02/01 ⚽ Kowloon City vs Sha Tin (BEE)
+https://live1080.nyxelledgepipeline.com/live/channel8.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z8yomovtj1jq0j6/image/small" group-title="Xôi Lạc Z TV" , 🟢 09:30 02/01 🏀 Utah Jazz vs Boston Celtics (HD TOMMY)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798861884-0-0-7715af40d9468d29b50b0f4ece8f3c0a
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7vepr1ge/image/small" group-title="Xôi Lạc Z TV" , 🟢 17:00 02/01 ⚽ Kowloon City vs Sha Tin (HD BEE)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798889762-0-0-14af17941b5d0710f68a9d2dfcbc9566
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/8yomojf07d8q0j6/image/small" group-title="Xôi Lạc Z TV" , 🟢 08:50 02/01 🥎 Manuel Guinard vs Olivia Nicholls (VIC)
-https://live1080.nyxelledgepipeline.com/live/channel32.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7y7er1ge/image/small" group-title="Xôi Lạc Z TV" , 🟢 17:00 02/01 ⚽ Juventus Youth vs Bologna U20 (LOGAN)
+https://live1080.nyxelledgepipeline.com/live/channel23.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/8yomojf07d8q0j6/image/small" group-title="Xôi Lạc Z TV" , 🟢 08:50 02/01 🥎 Manuel Guinard vs Olivia Nicholls (HD VIC)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798861889-0-0-2b6c2ef273d48b908138f56eb2e3a066
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7y7er1ge/image/small" group-title="Xôi Lạc Z TV" , 🟢 17:00 02/01 ⚽ Juventus Youth vs Bologna U20 (HD LOGAN)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798889767-0-0-fc460f7833a03b86d9d9b857c2c8381a
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/dj2ry1fn1vxr1zp/image/small" group-title="Xôi Lạc Z TV" , 🟢 10:10 02/01 🥎 Flavio Cobolli vs Holger Rune (LUCAS)
-https://live1080.nyxelledgepipeline.com/live/channel31.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohkz16q1zp/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Sông Lam Nghệ An vs PVF-CAND FC (FABIO)
+https://live1080.nyxelledgepipeline.com/live/channel2.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/dj2ry1fn1vxr1zp/image/small" group-title="Xôi Lạc Z TV" , 🟢 10:10 02/01 🥎 Flavio Cobolli vs Holger Rune (HD LUCAS)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-31.flv?auth_key=3000001798861896-0-0-e081be3b5daaf17cb4f1aff879cd9781
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohkz16q1zp/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Sông Lam Nghệ An vs PVF-CAND FC (HD FABIO)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798889773-0-0-06136fcc6e592f3f4887513397a65232
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h8278q86p/image/small" group-title="Xôi Lạc Z TV" , 12:50 02/01 ⚽ Nữ Sydney FC vs Nữ Brisbane Roar (RIO)
-https://live1080.nyxelledgepipeline.com/live/channel16.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h826oq86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Nam Định vs Xuân Thiện Phú Thọ (MAX)
+https://live1080.nyxelledgepipeline.com/live/channel6.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h8278q86p/image/small" group-title="Xôi Lạc Z TV" , 12:50 02/01 ⚽ Nữ Sydney FC vs Nữ Brisbane Roar (HD RIO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798861903-0-0-4549a28e62edb5a001552351606843e9
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h826oq86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Nam Định vs Xuân Thiện Phú Thọ (HD MAX)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798889779-0-0-aaad1e375a54086c60c4cbc4e7d81abb
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4jpgm0ve/image/small" group-title="Xôi Lạc Z TV" , 13:00 02/01 ⚽ Nữ Canberra United vs Nữ Melbourne Victory (ASTRA)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Bắc Ninh vs Văn Hiến (ASTRA)
 https://live1080.nyxelledgepipeline.com/live/channel11.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4jpgm0ve/image/small" group-title="Xôi Lạc Z TV" , 13:00 02/01 ⚽ Nữ Canberra United vs Nữ Melbourne Victory (HD ASTRA)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798861910-0-0-4601a52545ea90c54573c2ebb47d5b5e
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Bắc Ninh vs Văn Hiến (HD ASTRA)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798889785-0-0-6ced9e8fdfde8d58f498fe1d35d9cd26
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jh4l2jqwzv/image/small" group-title="Xôi Lạc Z TV" , 14:00 02/01 ⚽ Nữ WS Wanderers vs Nữ Adelaide United (TOM)
-https://live1080.nyxelledgepipeline.com/live/channel4.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkh4l26qg8n/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Life FC vs Police Commissary (ZANE)
+https://live1080.nyxelledgepipeline.com/live/channel22.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jh4l2jqwzv/image/small" group-title="Xôi Lạc Z TV" , 14:00 02/01 ⚽ Nữ WS Wanderers vs Nữ Adelaide United (HD TOM)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798861917-0-0-d36c688d91329cae5dc44935f2b02df1
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkh4l26qg8n/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Life FC vs Police Commissary (HD ZANE)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001798889791-0-0-2be831edd0c2a1f1e4aba6b341d29c36
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1hy5j7mojx/image/small" group-title="Xôi Lạc Z TV" , 14:30 02/01 ⚽ Nữ Taichung Blue vs Nữ Taipei Brao (HIRO)
-https://live1080.nyxelledgepipeline.com/live/channel14.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghgx95r6od/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Nagaworld vs Tiffy Army (RAVEN)
+https://live1080.nyxelledgepipeline.com/live/channel21.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1hy5j7mojx/image/small" group-title="Xôi Lạc Z TV" , 14:30 02/01 ⚽ Nữ Taichung Blue vs Nữ Taipei Brao (HD HIRO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001798861923-0-0-cf339ca4422f5f07c3d8b3693a66ea2e
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghgx95r6od/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 ⚽ Nagaworld vs Tiffy Army (HD RAVEN)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798889798-0-0-1bbefdbe8480da4181362404d6e9c3f4
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghynwr6od/image/small" group-title="Xôi Lạc Z TV" , 14:30 02/01 ⚽ PVF Việt Nam U19 vs Phù Đổng U19 (XMEN)
-https://live1080.nyxelledgepipeline.com/live/channel13.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghynwr6od/image/small" group-title="Xôi Lạc Z TV" , 14:30 02/01 ⚽ PVF Việt Nam U19 vs Phù Đổng U19 (HD XMEN)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001798861928-0-0-fbd38645482d42be55522c329a4fed4e
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4heweoq86p/image/small" group-title="Xôi Lạc Z TV" , 15:30 02/01 ⚽ Abahani Limited vs Fortis FC (JEAN)
-https://live2.pro2cdnlive.com/live/channel7.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4heweoq86p/image/small" group-title="Xôi Lạc Z TV" , 15:30 02/01 ⚽ Abahani Limited vs Fortis FC (HD JEAN)
-https://live2.pro2cdnlive.com/live/channel-7.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1hyknomojx/image/small" group-title="Xôi Lạc Z TV" , 15:30 02/01 ⚽ Dhaka Wanderers vs Rahmatgonj MFS (POLO)
-https://live2.pro2cdnlive.com/live/channel10.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1hyknomojx/image/small" group-title="Xôi Lạc Z TV" , 15:30 02/01 ⚽ Dhaka Wanderers vs Rahmatgonj MFS (HD POLO)
-https://live2.pro2cdnlive.com/live/channel-10.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghep3jmoep/image/small" group-title="Xôi Lạc Z TV" , 16:00 02/01 ⚽ Shan United vs Yangon City (TONI)
-https://live2.pro2cdnlive.com/live/channel9.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghep3jmoep/image/small" group-title="Xôi Lạc Z TV" , 16:00 02/01 ⚽ Shan United vs Yangon City (HD TONI)
-https://live2.pro2cdnlive.com/live/channel-9.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlh650ryk0/image/small" group-title="Xôi Lạc Z TV" , 15:40 02/01 ⚽ Sydney FC vs Brisbane Roar (FELIX)
-https://live2.pro2cdnlive.com/live/channel24.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlh650ryk0/image/small" group-title="Xôi Lạc Z TV" , 15:40 02/01 ⚽ Sydney FC vs Brisbane Roar (HD FELIX)
-https://live2.pro2cdnlive.com/live/channel-24.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohknvnq1zp/image/small" group-title="Xôi Lạc Z TV" , 16:00 02/01 ⚽ Hantharwady Utd vs Dagon Star United (NEMO)
-https://live2.pro2cdnlive.com/live/channel17.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohknvnq1zp/image/small" group-title="Xôi Lạc Z TV" , 16:00 02/01 ⚽ Hantharwady Utd vs Dagon Star United (HD NEMO)
-https://live2.pro2cdnlive.com/live/channel-17.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7vepr1ge/image/small" group-title="Xôi Lạc Z TV" , 17:00 02/01 ⚽ Kowloon City vs Sha Tin (BEE)
-https://live2.pro2cdnlive.com/live/channel8.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7vepr1ge/image/small" group-title="Xôi Lạc Z TV" , 17:00 02/01 ⚽ Kowloon City vs Sha Tin (HD BEE)
-https://live2.pro2cdnlive.com/live/channel-8.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7y7er1ge/image/small" group-title="Xôi Lạc Z TV" , 17:00 02/01 ⚽ Juventus Youth vs Bologna U20 (LOGAN)
-https://live2.pro2cdnlive.com/live/channel23.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7y7er1ge/image/small" group-title="Xôi Lạc Z TV" , 17:00 02/01 ⚽ Juventus Youth vs Bologna U20 (HD LOGAN)
-https://live2.pro2cdnlive.com/live/channel-23.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohkz16q1zp/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 ⚽ Sông Lam Nghệ An vs PVF-CAND FC (FABIO)
-https://live2.pro2cdnlive.com/live/channel2.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohkz16q1zp/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 ⚽ Sông Lam Nghệ An vs PVF-CAND FC (HD FABIO)
-https://live2.pro2cdnlive.com/live/channel-2.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h826oq86p/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 ⚽ Nam Định vs Xuân Thiện Phú Thọ (MAX)
-https://live2.pro2cdnlive.com/live/channel6.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h826oq86p/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 ⚽ Nam Định vs Xuân Thiện Phú Thọ (HD MAX)
-https://live2.pro2cdnlive.com/live/channel-6.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 ⚽ Bắc Ninh vs Văn Hiến (ASTRA)
-https://live2.pro2cdnlive.com/live/channel11.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 ⚽ Bắc Ninh vs Văn Hiến (HD ASTRA)
-https://live2.pro2cdnlive.com/live/channel-11.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkh4l26qg8n/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 ⚽ Life FC vs Police Commissary (ZANE)
-https://live2.pro2cdnlive.com/live/channel22.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkh4l26qg8n/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 ⚽ Life FC vs Police Commissary (HD ZANE)
-https://live2.pro2cdnlive.com/live/channel-22.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z318q6ntd12mo9j/image/small" group-title="Xôi Lạc Z TV" , 12:00 02/01 🏀 Daegu KOGAS vs Suwon Sonicboom (KOBE)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/p3glrwyte8wqdyj/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 02/01 🏀 Guangdong Sunshine vs Beijing Royal (KOBE)
 https://live1080.nyxelledgepipeline.com/live/channel27.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/z318q6ntd12mo9j/image/small" group-title="Xôi Lạc Z TV" , 12:00 02/01 🏀 Daegu KOGAS vs Suwon Sonicboom (HD KOBE)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798861952-0-0-5f74e15d94ee5d9017c4384478b5efd4
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/p3glrwyte8wqdyj/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 02/01 🏀 Guangdong Sunshine vs Beijing Royal (HD KOBE)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798889805-0-0-07f6dd8e95d8479cc22288e4839d5029
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/56ypq3ktjjomd7o/image/small" group-title="Xôi Lạc Z TV" , 13:30 02/01 🏀 lllawarra Hawks vs Cairns Taipans (TOMMY)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/e4wyrn1tny1q86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 02/01 🏀 Jilin Northeast Tigers vs Nanjing Monkey Kings (TOMMY)
 https://live1080.nyxelledgepipeline.com/live/channel29.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/56ypq3ktjjomd7o/image/small" group-title="Xôi Lạc Z TV" , 13:30 02/01 🏀 lllawarra Hawks vs Cairns Taipans (HD TOMMY)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798861957-0-0-7a822fbd378209a2e34604742d2b5fde
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/e4wyrn1tny1q86p/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 02/01 🏀 Jilin Northeast Tigers vs Nanjing Monkey Kings (HD TOMMY)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798889811-0-0-b9ae855e7ece572edae514c7404cdf75
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/jednm9kt47eryox/image/small" group-title="Xôi Lạc Z TV" , 15:30 02/01 🏀 Adelaide 36ers vs SEM Phoenix (ALAN)
-https://live2.pro2cdnlive.com/live/channel25.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/yl5ergyt6k6r8k0/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 02/01 🏀 Zhejiang Chouzhou vs Shenzhen Leopards (ALAN)
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/jednm9kt47eryox/image/small" group-title="Xôi Lạc Z TV" , 15:30 02/01 🏀 Adelaide 36ers vs SEM Phoenix (HD ALAN)
-https://live2.pro2cdnlive.com/live/channel-25.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/yl5ergyt6k6r8k0/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:35 02/01 🏀 Zhejiang Chouzhou vs Shenzhen Leopards (HD ALAN)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798889817-0-0-88b2e466ac38b0b93e0927e83b3136a3
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/p3glrwyte8wqdyj/image/small" group-title="Xôi Lạc Z TV" , 18:35 02/01 🏀 Guangdong Sunshine vs Beijing Royal (KOBE)
-https://live2.pro2cdnlive.com/live/channel27.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhx01r8k0/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 🏐 Nữ Vakifbank vs Nữ Goztepe (TYSON)
+https://live1080.nyxelledgepipeline.com/live/channel33.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/p3glrwyte8wqdyj/image/small" group-title="Xôi Lạc Z TV" , 18:35 02/01 🏀 Guangdong Sunshine vs Beijing Royal (HD KOBE)
-https://live2.pro2cdnlive.com/live/channel-27.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhx01r8k0/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 🏐 Nữ Vakifbank vs Nữ Goztepe (HD TYSON)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-33.flv?auth_key=3000001798889823-0-0-a1540ed5bc156b188a75f44371ff7f7c
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/e4wyrn1tny1q86p/image/small" group-title="Xôi Lạc Z TV" , 18:35 02/01 🏀 Jilin Northeast Tigers vs Nanjing Monkey Kings (TOMMY)
-https://live2.pro2cdnlive.com/live/channel29.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3lz1qoj/image/small" group-title="Xôi Lạc Z TV" , 🟢 16:00 02/01 🎮 PE vs 7H (MARTY)
+https://live1080.nyxelledgepipeline.com/live/channel30.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/e4wyrn1tny1q86p/image/small" group-title="Xôi Lạc Z TV" , 18:35 02/01 🏀 Jilin Northeast Tigers vs Nanjing Monkey Kings (HD TOMMY)
-https://live2.pro2cdnlive.com/live/channel-29.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3lz1qoj/image/small" group-title="Xôi Lạc Z TV" , 🟢 16:00 02/01 🎮 PE vs 7H (HD MARTY)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-30.flv?auth_key=3000001798889828-0-0-bc0312f3b50cd59ad13ebaf2f962d370
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/yl5ergyt6k6r8k0/image/small" group-title="Xôi Lạc Z TV" , 18:35 02/01 🏀 Zhejiang Chouzhou vs Shenzhen Leopards (ALAN)
-https://live2.pro2cdnlive.com/live/channel25.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3x7jqoj/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 🎮 TSN vs Zeal Temperature (MARTY)
+https://live1080.nyxelledgepipeline.com/live/channel30.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/yl5ergyt6k6r8k0/image/small" group-title="Xôi Lạc Z TV" , 18:35 02/01 🏀 Zhejiang Chouzhou vs Shenzhen Leopards (HD ALAN)
-https://live2.pro2cdnlive.com/live/channel-25.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3x7jqoj/image/small" group-title="Xôi Lạc Z TV" , 🟢 18:00 02/01 🎮 TSN vs Zeal Temperature (HD MARTY)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-30.flv?auth_key=3000001798889834-0-0-1f3528a16b23bb088400c37d68ad6b63
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/6ypq3pf9oderd7o/image/small" group-title="Xôi Lạc Z TV" , 13:30 02/01 🥎 Laura Samson vs Maria Sakkari (VIC)
-https://live1080.nyxelledgepipeline.com/live/channel32.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:30 02/01 ⚽ Brighton vs Manchester United (ROY)
+https://live1080.nyxelledgepipeline.com/live/channel1.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/6ypq3pf9oderd7o/image/small" group-title="Xôi Lạc Z TV" , 13:30 02/01 🥎 Laura Samson vs Maria Sakkari (HD VIC)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798861970-0-0-4db0a704d3b8d3b28389c60c868e58c3
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:30 02/01 ⚽ Brighton vs Manchester United (HD ROY)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798889839-0-0-8446a5ef389250101a15ab09019ec510
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/vjxm85fjzn5m6od/image/small" group-title="Xôi Lạc Z TV" , 14:40 02/01 🥎 Jiri Lehecka vs Stefanos Tsitsipas (VIC)
-https://live1080.nyxelledgepipeline.com/live/channel32.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:30 02/01 ⚽ Brighton vs Manchester United (RIO)
+https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=5c2d3409194d135cbe019797235c86c0&wsABSTime=1798933042
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/vjxm85fjzn5m6od/image/small" group-title="Xôi Lạc Z TV" , 14:40 02/01 🥎 Jiri Lehecka vs Stefanos Tsitsipas (HD VIC)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798861977-0-0-d015649cdbf37b83b0e5c468dcc8a6e2
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:30 02/01 ⚽ Brighton vs Manchester United (HD RIO)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798889844-0-0-e1a9020dc2c254ca8b227f68cc009b15
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:30 02/01 ⚽ Brighton vs Manchester United (NICK)
+https://live1080.nyxelledgepipeline.com/live/channel5.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:30 02/01 ⚽ Brighton vs Manchester United (HD NICK)
+https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=04d9c23ede8853df3c36854dec10e461&wsABSTime=1798933048
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Arsenal vs Ipswich Town (ROY)
+https://live1080.nyxelledgepipeline.com/live/channel1.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Arsenal vs Ipswich Town (HD ROY)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798889854-0-0-d8e0504dd5737f3b88ab874ecd49b159
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Arsenal vs Ipswich Town (TOM)
+https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=745349bc17456795c69d17680e326a81&wsABSTime=1798933057
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Arsenal vs Ipswich Town (HD TOM)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798889858-0-0-5ec62e04e59fa1cbd438cc63aeac6078
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Arsenal vs Ipswich Town (BRADY)
+https://live1080.nyxelledgepipeline.com/live/channel15.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Arsenal vs Ipswich Town (HD BRADY)
+https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=c2c637950ef566eae7d41075ba5f0f37&wsABSTime=1798933061
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Liverpool vs Coventry City (NICK)
+https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=ce52072792a4c4c50159c773595199c3&wsABSTime=1798933066
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Liverpool vs Coventry City (HD NICK)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001798889867-0-0-132cdecd3210ed5878a5285aea0a470d
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Liverpool vs Coventry City (FELIX)
+https://live1080.nyxelledgepipeline.com/live/channel24.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Liverpool vs Coventry City (HD FELIX)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001798889871-0-0-499111d34eaaabea62be1223b8f85b3d
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Liverpool vs Coventry City (FABIO)
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=c6baf10575226fca18b3c557b62f05ab&wsABSTime=1798933073
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small" group-title="Xôi Lạc Z TV" , 22:00 02/01 ⚽ Liverpool vs Coventry City (HD FABIO)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798889875-0-0-c6621bbb831e41520b8f018864a00e24
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whgx7vryox/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:15 02/01 ⚽ Melaka FC vs Terengganu FC (JOHAN)
+https://live1080.nyxelledgepipeline.com/live/channel12.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whgx7vryox/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:15 02/01 ⚽ Melaka FC vs Terengganu FC (HD JOHAN)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001798889881-0-0-80c7892f46096b352ae1a6ab13132a93
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phd8em2wd/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:30 02/01 ⚽ Dundee F.C. vs Dundee United (OLER)
+https://live1080.nyxelledgepipeline.com/live/channel28.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phd8em2wd/image/small" group-title="Xôi Lạc Z TV" , 🟡 19:30 02/01 ⚽ Dundee F.C. vs Dundee United (HD OLER)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798889886-0-0-37d6cbc2dbb606f1c3b07e62de06c3e5
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h407lq86p/image/small" group-title="Xôi Lạc Z TV" , 19:55 02/01 ⚽ Dubai United vs Al-Ain FC (SILVA)
+https://live1080.nyxelledgepipeline.com/live/channel20.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h407lq86p/image/small" group-title="Xôi Lạc Z TV" , 19:55 02/01 ⚽ Dubai United vs Al-Ain FC (HD SILVA)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798889893-0-0-cb26d3539fbdf46a204d650065ad8185
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/ednm9ef5jz4ryox/image/small" group-title="Xôi Lạc Z TV" , 06:30 03/01 🥎 Alexander Blockx vs Tomas Martin Etcheverry (LUCAS)
 https://live2.pro2cdnlive.com/live/channel31.flv
@@ -186,27 +174,45 @@ https://live2.pro2cdnlive.com/live/channel31.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/x7lm7nf0ldjq2wd/image/small" group-title="Xôi Lạc Z TV" , 07:40 03/01 🥎 Elise Mertens vs Solana Sierra (HD LUCAS)
 https://live2.pro2cdnlive.com/live/channel-31.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhxklr8k0/image/small" group-title="Xôi Lạc Z TV" , 12:05 02/01 🏐 Nữ Denso Airybees vs Nữ Green Wings (TYSON)
-https://live1080.nyxelledgepipeline.com/live/channel33.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/vjxm85fjzn5m6od/image/small" group-title="Xôi Lạc Z TV" , 06:30 04/01 🥎 Jiri Lehecka vs Fabian Marozsan (LUCAS)
+https://live2.pro2cdnlive.com/live/channel31.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhxklr8k0/image/small" group-title="Xôi Lạc Z TV" , 12:05 02/01 🏐 Nữ Denso Airybees vs Nữ Green Wings (HD TYSON)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-33.flv?auth_key=3000001798861985-0-0-1f694f815959db5ed0ba0ed74c2116b8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/vjxm85fjzn5m6od/image/small" group-title="Xôi Lạc Z TV" , 06:30 04/01 🥎 Jiri Lehecka vs Fabian Marozsan (HD LUCAS)
+https://live2.pro2cdnlive.com/live/channel-31.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/9k82redh53xqepz/image/small" group-title="Xôi Lạc Z TV" , 15:05 02/01 🏐 Panasonic Panthers vs Hokkaido Yellow Stars (TYSON)
-https://live2.pro2cdnlive.com/live/channel33.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/jw2r0jfw285mz84/image/small" group-title="Xôi Lạc Z TV" , 07:40 04/01 🥎 Linda Noskova vs Anna Bondar (LUCAS)
+https://live2.pro2cdnlive.com/live/channel31.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/9k82redh53xqepz/image/small" group-title="Xôi Lạc Z TV" , 15:05 02/01 🏐 Panasonic Panthers vs Hokkaido Yellow Stars (HD TYSON)
-https://live2.pro2cdnlive.com/live/channel-33.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/jw2r0jfw285mz84/image/small" group-title="Xôi Lạc Z TV" , 07:40 04/01 🥎 Linda Noskova vs Anna Bondar (HD LUCAS)
+https://live2.pro2cdnlive.com/live/channel-31.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhx01r8k0/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 🏐 Nữ Vakifbank vs Nữ Goztepe (TYSON)
-https://live2.pro2cdnlive.com/live/channel33.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/k82re9f2wyzmepz/image/small" group-title="Xôi Lạc Z TV" , 16:00 04/01 🥎 Ben Shelton vs Dino Prizmic (LUCAS)
+https://live2.pro2cdnlive.com/live/channel31.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhx01r8k0/image/small" group-title="Xôi Lạc Z TV" , 18:00 02/01 🏐 Nữ Vakifbank vs Nữ Goztepe (HD TYSON)
-https://live2.pro2cdnlive.com/live/channel-33.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/k82re9f2wyzmepz/image/small" group-title="Xôi Lạc Z TV" , 16:00 04/01 🥎 Ben Shelton vs Dino Prizmic (HD LUCAS)
+https://live2.pro2cdnlive.com/live/channel-31.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/n54ql4f8go0rvy9/image/small" group-title="Xôi Lạc Z TV" , 17:10 04/01 🥎 Coco Gauff vs Donna Vekic (LUCAS)
+https://live2.pro2cdnlive.com/live/channel31.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/n54ql4f8go0rvy9/image/small" group-title="Xôi Lạc Z TV" , 17:10 04/01 🥎 Coco Gauff vs Donna Vekic (HD LUCAS)
+https://live2.pro2cdnlive.com/live/channel-31.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/8y39mpwhgo0qojx/image/small" group-title="Xôi Lạc Z TV" , 21:00 02/01 🏐 Politechnika Lublin vs Kedzierzyn-Kozle (TYSON)
-https://live2.pro2cdnlive.com/live/channel33.flv
+https://live1080.nyxelledgepipeline.com/live/channel33.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/8y39mpwhgo0qojx/image/small" group-title="Xôi Lạc Z TV" , 21:00 02/01 🏐 Politechnika Lublin vs Kedzierzyn-Kozle (HD TYSON)
-https://live2.pro2cdnlive.com/live/channel-33.flv
+https://live2.vortexstreamnodecdn.com/livecdn/channel-33.flv?auth_key=3000001798889906-0-0-7f07e96fcbd5d0e70ea5bfe3e2ed1bba
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/6ypq3e3u021omd7/image/small" group-title="Xôi Lạc Z TV" , 14:00 03/01 🎮 K.O vs Big Green Mood (MARTY)
+https://live2.pro2cdnlive.com/live/channel30.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/6ypq3e3u021omd7/image/small" group-title="Xôi Lạc Z TV" , 14:00 03/01 🎮 K.O vs Big Green Mood (HD MARTY)
+https://live2.pro2cdnlive.com/live/channel-30.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3le4qoj/image/small" group-title="Xôi Lạc Z TV" , 17:00 03/01 🎮 OIG vs Omnipotence (MARTY)
+https://live2.pro2cdnlive.com/live/channel30.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/team/y39mp8xu3le4qoj/image/small" group-title="Xôi Lạc Z TV" , 17:00 03/01 🎮 OIG vs Omnipotence (HD MARTY)
+https://live2.pro2cdnlive.com/live/channel-30.flv
 
